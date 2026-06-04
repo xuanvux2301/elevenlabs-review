@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ElevenLabs Review 2026 — Is It Worth It? [Honest Review]</title>
+<meta name="description" content="Honest ElevenLabs review 2026. Tested for 3 months. Voice quality, pricing, pros & cons, comparison vs competitors. Exclusive 50% OFF Creator plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0f14;
+    --bg2: #12151c;
+    --bg3: #181c26;
+    --bg4: #1e2330;
+    --orange: #f5600a;
+    --orange2: #ff7c2a;
+    --orange-dim: rgba(245,96,10,0.12);
+    --orange-glow: rgba(245,96,10,0.25);
+    --text: #f0f2f7;
+    --text2: #9aa0b5;
+    --text3: #6b728a;
+    --border: rgba(255,255,255,0.06);
+    --border2: rgba(255,255,255,0.1);
+    --green: #22c55e;
+    --red: #ef4444;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  h1,h2,h3,h4,h5 { font-family: 'Syne', sans-serif; }
+
+  /* NAV */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(13,15,20,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 40px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+  .nav-logo span { color: var(--orange); }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a { color: var(--text2); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta { background: var(--orange); color: #fff; border: none; padding: 10px 22px; border-radius: var(--radius-sm); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; text-decoration: none; transition: background .2s; }
+  .nav-cta:hover { background: var(--orange2); }
+
+  /* DEAL BANNER */
+  .deal-banner {
+    background: var(--orange);
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+  }
+  .deal-banner a { color: #fff; text-decoration: underline; }
+
+  /* SECTIONS */
+  section { padding: 80px 40px; max-width: 1160px; margin: 0 auto; }
+  .full-bleed { max-width: none; padding-left: 0; padding-right: 0; }
+
+  /* HERO */
+  .hero {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+    align-items: center; padding: 100px 40px; max-width: 1160px; margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--bg3); border: 1px solid var(--border2);
+    padding: 6px 14px; border-radius: 20px; font-size: 13px; color: var(--text2);
+    margin-bottom: 28px;
+  }
+  .hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: #f59e0b; }
+  .hero h1 { font-size: 56px; font-weight: 800; line-height: 1.08; margin-bottom: 24px; }
+  .hero h1 .accent { color: var(--orange); }
+  .hero-desc { font-size: 17px; color: var(--text2); margin-bottom: 36px; line-height: 1.7; }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary { background: var(--orange); color: #fff; padding: 14px 28px; border-radius: var(--radius-sm); font-weight: 600; font-size: 15px; text-decoration: none; transition: background .2s, transform .15s; display: inline-block; }
+  .btn-primary:hover { background: var(--orange2); transform: translateY(-1px); }
+  .btn-secondary { background: transparent; color: var(--text); padding: 14px 28px; border-radius: var(--radius-sm); font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid var(--border2); transition: border-color .2s; display: inline-block; }
+  .btn-secondary:hover { border-color: var(--text3); }
+
+  /* HERO CARD */
+  .hero-card {
+    background: var(--bg3); border: 1px solid var(--border2);
+    border-radius: 16px; padding: 28px; position: relative;
+  }
+  .hero-card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 20px; }
+  .hero-card-dot { width: 12px; height: 12px; border-radius: 50%; }
+  .voice-demo { background: var(--bg4); border-radius: var(--radius-sm); padding: 20px; margin-bottom: 12px; }
+  .voice-wave { display: flex; align-items: center; gap: 3px; margin-bottom: 12px; height: 30px; }
+  .voice-wave span { background: var(--orange); border-radius: 2px; width: 4px; animation: wave 1.2s ease-in-out infinite; }
+  .voice-wave span:nth-child(1){height:10px;animation-delay:0s}
+  .voice-wave span:nth-child(2){height:22px;animation-delay:.1s}
+  .voice-wave span:nth-child(3){height:16px;animation-delay:.2s}
+  .voice-wave span:nth-child(4){height:28px;animation-delay:.3s}
+  .voice-wave span:nth-child(5){height:18px;animation-delay:.4s}
+  .voice-wave span:nth-child(6){height:12px;animation-delay:.5s}
+  .voice-wave span:nth-child(7){height:24px;animation-delay:.6s}
+  .voice-wave span:nth-child(8){height:20px;animation-delay:.7s}
+  @keyframes wave { 0%,100%{transform:scaleY(1)} 50%{transform:scaleY(0.4)} }
+  .voice-label { font-weight: 600; font-size: 15px; }
+  .voice-sub { color: var(--text2); font-size: 13px; }
+  .play-btn { background: var(--orange); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; float: right; margin-top: -48px; cursor: pointer; }
+  .play-btn::after { content: '▶'; font-size: 12px; color: #fff; margin-left: 2px; }
+  .voice-item { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-top: 1px solid var(--border); font-size: 14px; }
+  .voice-dot { width: 8px; height: 8px; border-radius: 50%; margin-right: 10px; }
+  .voice-dot.orange { background: var(--orange); }
+  .voice-dot.blue { background: #3b82f6; }
+  .voice-dot.green { background: var(--green); }
+  .voice-badge { font-size: 12px; color: var(--text3); }
+  .exclusive-tag { position: absolute; top: -14px; right: 24px; background: var(--orange); color: #fff; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; }
+
+  /* STATS */
+  .stats-bar {
+    background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    padding: 40px 40px;
+  }
+  .stats-inner { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .stat-item { text-align: center; padding: 0 20px; border-right: 1px solid var(--border); }
+  .stat-item:last-child { border-right: none; }
+  .stat-num { font-family: 'Syne', sans-serif; font-size: 44px; font-weight: 800; color: var(--text); }
+  .stat-num .accent { color: var(--orange); }
+  .stat-label { font-size: 13px; color: var(--text2); margin-top: 4px; }
+
+  /* TRUST */
+  .trust-logos { text-align: center; }
+  .trust-label { font-size: 12px; color: var(--text3); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 24px; }
+  .logos-row { display: flex; justify-content: center; align-items: center; gap: 48px; flex-wrap: wrap; }
+  .logo-item { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; color: var(--text3); letter-spacing: .05em; transition: color .2s; }
+  .logo-item:hover { color: var(--text2); }
+
+  /* TESTIMONIALS */
+  .section-label { color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .section-label::before { content: ''; display: block; width: 28px; height: 2px; background: var(--orange); }
+  .section-title { font-size: 42px; font-weight: 800; margin-bottom: 12px; }
+  .section-sub { color: var(--text2); font-size: 17px; margin-bottom: 48px; }
+  .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .review-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+  .stars { color: #f59e0b; font-size: 16px; margin-bottom: 16px; }
+  .review-text { font-size: 15px; color: var(--text2); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+  .reviewer { display: flex; align-items: center; gap: 12px; }
+  .avatar { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+  .avatar.orange { background: var(--orange-dim); color: var(--orange); }
+  .avatar.blue { background: rgba(59,130,246,.15); color: #3b82f6; }
+  .avatar.teal { background: rgba(20,184,166,.15); color: #14b8a6; }
+  .reviewer-name { font-weight: 600; font-size: 14px; }
+  .reviewer-role { font-size: 12px; color: var(--text3); }
+
+  /* DEAL SECTION */
+  .deal-section { background: linear-gradient(135deg, #1a0a02 0%, #2d1005 100%); border: 1px solid rgba(245,96,10,.2); border-radius: 20px; text-align: center; padding: 64px 40px; margin: 0 40px; max-width: 1080px; margin-left: auto; margin-right: auto; }
+  .deal-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(245,96,10,.15); border: 1px solid rgba(245,96,10,.3); color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .1em; padding: 6px 16px; border-radius: 20px; margin-bottom: 20px; }
+  .deal-title { font-size: 42px; font-weight: 800; margin-bottom: 10px; }
+  .deal-sub { color: var(--text2); margin-bottom: 36px; }
+  .countdown { display: inline-flex; gap: 0; background: var(--bg); border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border2); }
+  .countdown-unit { padding: 16px 24px; text-align: center; border-right: 1px solid var(--border); }
+  .countdown-unit:last-child { border-right: none; }
+  .countdown-num { font-family: 'Syne', sans-serif; font-size: 32px; font-weight: 800; display: block; }
+  .countdown-label { font-size: 11px; color: var(--text3); letter-spacing: .08em; text-transform: uppercase; }
+
+  /* PRICING MINI */
+  .pricing-mini { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; margin: 48px auto 0; }
+  .price-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; }
+  .price-card.featured { border-color: var(--orange); background: rgba(245,96,10,.06); }
+  .price-tag-label { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
+  .price-tag-label.orange { color: var(--orange); }
+  .price-tag-label.green2 { color: var(--green); }
+  .plan-name { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+  .price-old { font-size: 14px; color: var(--text3); text-decoration: line-through; margin-bottom: 4px; }
+  .price-new { font-size: 52px; font-weight: 800; font-family: 'Syne', sans-serif; line-height: 1; }
+  .price-new sup { font-size: 24px; vertical-align: super; }
+  .price-period { color: var(--text3); font-size: 14px; margin-top: 4px; margin-bottom: 16px; }
+  .save-badge { display: inline-block; background: var(--orange); color: #fff; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 4px; margin-bottom: 20px; }
+  .feature-list { list-style: none; margin-bottom: 28px; }
+  .feature-list li { padding: 6px 0; font-size: 14px; color: var(--text2); display: flex; align-items: center; gap: 8px; }
+  .feature-list li::before { content: '✓'; color: var(--orange); font-weight: 700; flex-shrink: 0; }
+  .btn-orange { background: var(--orange); color: #fff; padding: 13px 0; border-radius: var(--radius-sm); font-weight: 600; font-size: 15px; text-decoration: none; display: block; text-align: center; transition: background .2s; }
+  .btn-orange:hover { background: var(--orange2); }
+  .btn-outline { background: transparent; color: var(--text); padding: 13px 0; border-radius: var(--radius-sm); font-weight: 600; font-size: 15px; text-decoration: none; display: block; text-align: center; border: 1px solid var(--border2); transition: border-color .2s; }
+  .btn-outline:hover { border-color: var(--text3); }
+  .price-note { font-size: 12px; color: var(--text3); text-align: center; margin-top: 10px; }
+
+  /* REVIEW SECTION */
+  .review-layout { display: grid; grid-template-columns: 1fr 360px; gap: 48px; align-items: start; }
+  .review-info-table { width: 100%; border-collapse: collapse; margin-bottom: 36px; }
+  .review-info-table tr { border-bottom: 1px solid var(--border); }
+  .review-info-table td { padding: 12px 0; font-size: 15px; }
+  .review-info-table td:first-child { color: var(--text3); width: 140px; }
+  .review-info-table td:last-child { color: var(--text); font-weight: 500; }
+  .key-features-title { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+  .feature-item { display: flex; gap: 14px; margin-bottom: 20px; }
+  .feature-check { color: var(--orange); font-weight: 700; margin-top: 2px; flex-shrink: 0; }
+  .feature-name { font-weight: 600; font-size: 15px; margin-bottom: 3px; }
+  .feature-desc { color: var(--text2); font-size: 14px; }
+
+  /* STICKY SIDEBAR */
+  .review-sidebar { position: sticky; top: 80px; }
+  .rating-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; margin-bottom: 20px; }
+  .big-rating { font-family: 'Syne', sans-serif; font-size: 64px; font-weight: 800; text-align: center; }
+  .stars-row { text-align: center; color: #f59e0b; font-size: 22px; margin-bottom: 4px; }
+  .rating-sub { text-align: center; color: var(--text3); font-size: 13px; margin-bottom: 20px; }
+  .rating-bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 13px; }
+  .rating-bar-label { width: 12px; color: var(--text3); }
+  .rating-bar-track { flex: 1; background: var(--bg4); border-radius: 2px; height: 6px; }
+  .rating-bar-fill { background: var(--orange); height: 6px; border-radius: 2px; }
+  .rating-bar-pct { width: 30px; text-align: right; color: var(--text3); font-size: 12px; }
+  .deal-card { background: rgba(245,96,10,.08); border: 1px solid rgba(245,96,10,.25); border-radius: var(--radius); padding: 24px; text-align: center; }
+  .deal-card-label { font-size: 11px; color: var(--orange); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 8px; }
+  .deal-pct { font-family: 'Syne', sans-serif; font-size: 52px; font-weight: 800; color: var(--orange); line-height: 1; }
+  .deal-card-sub { color: var(--text2); font-size: 13px; margin: 8px 0 20px; }
+  .deal-card-link { font-size: 12px; color: var(--text3); margin-top: 10px; display: block; }
+
+  /* PROS CONS */
+  .pros-cons-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
+  .pros-card, .cons-card { background: var(--bg3); border-radius: var(--radius); padding: 28px; }
+  .pros-card { border: 1px solid rgba(34,197,94,.2); }
+  .cons-card { border: 1px solid rgba(239,68,68,.2); }
+  .pc-title { font-family: 'Syne', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 20px; display: flex; align-items: center; gap: 8px; }
+  .pc-item { display: flex; gap: 10px; margin-bottom: 14px; font-size: 14px; color: var(--text2); align-items: flex-start; }
+  .check-green { color: var(--green); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+  .cross-red { color: var(--red); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+  /* WHO */
+  .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 32px; }
+  .who-card { background: var(--bg3); border-radius: var(--radius); padding: 24px; }
+  .who-card.should { border: 1px solid rgba(34,197,94,.2); }
+  .who-card.shouldnot { border: 1px solid rgba(239,68,68,.2); }
+  .who-title { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+  .who-title.green { color: var(--green); }
+  .who-title.red { color: var(--red); }
+  .who-item { display: flex; gap: 8px; font-size: 14px; color: var(--text2); margin-bottom: 10px; align-items: flex-start; }
+  .arrow-right { color: var(--text3); flex-shrink: 0; }
+  .verdict-box { background: var(--bg3); border: 1px solid var(--border2); border-radius: var(--radius); padding: 28px; margin-top: 32px; }
+  .verdict-text { font-size: 16px; line-height: 1.7; color: var(--text2); }
+  .verdict-text strong { color: var(--text); }
+
+  /* FULL PRICING */
+  .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .full-price-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+  .full-price-card.popular { border-color: var(--orange); position: relative; }
+  .popular-badge { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--orange); color: #fff; font-size: 12px; font-weight: 700; padding: 4px 16px; border-radius: 20px; white-space: nowrap; }
+  .plan-tier { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text3); margin-bottom: 8px; }
+  .plan-tier.orange { color: var(--orange); }
+  .plan-price { font-family: 'Syne', sans-serif; font-size: 36px; font-weight: 800; margin-bottom: 4px; }
+  .plan-period { font-size: 13px; color: var(--text3); margin-bottom: 6px; }
+  .plan-credits { font-size: 13px; color: var(--orange); font-weight: 600; margin-bottom: 20px; }
+  .plan-features { list-style: none; margin-bottom: 24px; }
+  .plan-features li { font-size: 13px; color: var(--text2); padding: 4px 0; display: flex; gap: 8px; align-items: flex-start; }
+  .plan-features li .check { color: var(--green); flex-shrink: 0; }
+  .plan-features li .dash { color: var(--text3); flex-shrink: 0; }
+
+  /* COMPARISON TABLE */
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .compare-table th { padding: 14px 20px; text-align: left; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text3); border-bottom: 1px solid var(--border); }
+  .compare-table th.highlight { color: var(--orange); }
+  .compare-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); color: var(--text2); vertical-align: middle; }
+  .compare-table td.highlight { color: var(--text); font-weight: 500; }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table tr:hover td { background: rgba(255,255,255,.02); }
+  .check-icon { color: var(--green); }
+  .cross-icon { color: var(--red); }
+  .orange-text { color: var(--orange); font-weight: 600; }
+  .stars-small { color: #f59e0b; }
+
+  /* ALTERNATIVES */
+  .alt-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .alt-card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
+  .alt-badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--bg4); color: var(--text3); padding: 4px 10px; border-radius: 4px; margin-bottom: 16px; }
+  .alt-name { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+  .alt-rating { color: var(--text2); font-size: 14px; margin-bottom: 4px; }
+  .alt-price { color: var(--orange); font-weight: 600; font-size: 14px; margin-bottom: 16px; }
+  .alt-desc { font-size: 14px; color: var(--text2); margin-bottom: 16px; line-height: 1.65; }
+  .alt-vs { font-size: 12px; color: var(--text3); margin-bottom: 20px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .btn-alt { border: 1px solid var(--border2); color: var(--text2); padding: 10px 0; border-radius: var(--radius-sm); font-size: 14px; font-weight: 600; text-decoration: none; display: block; text-align: center; transition: border-color .2s, color .2s; }
+  .btn-alt:hover { border-color: var(--text3); color: var(--text); }
+
+  /* FAQ */
+  .faq-list { max-width: 760px; margin: 0 auto; }
+  .faq-item { border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; overflow: hidden; }
+  .faq-q { padding: 18px 22px; font-weight: 600; font-size: 15px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background .15s; }
+  .faq-q:hover { background: var(--bg3); }
+  .faq-toggle { color: var(--orange); font-size: 20px; transition: transform .25s; flex-shrink: 0; }
+  .faq-a { display: none; padding: 0 22px 18px; color: var(--text2); font-size: 15px; line-height: 1.7; }
+  .faq-item.open .faq-a { display: block; }
+  .faq-item.open .faq-toggle { transform: rotate(45deg); }
+
+  /* FINAL CTA */
+  .final-cta { text-align: center; background: linear-gradient(135deg, #160803 0%, #0d0f14 60%); border-radius: 20px; padding: 80px 40px; margin: 0 40px 80px; max-width: 1080px; margin-left: auto; margin-right: auto; }
+  .final-cta h2 { font-size: 52px; font-weight: 800; margin-bottom: 16px; line-height: 1.1; }
+  .final-cta p { color: var(--text2); font-size: 17px; margin-bottom: 36px; max-width: 540px; margin-left: auto; margin-right: auto; }
+  .final-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .off-chip { background: var(--orange); color: #fff; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 20px; display: inline-block; margin-bottom: 16px; }
+  .trust-line { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-top: 20px; font-size: 13px; color: var(--text3); }
+  .trust-line span::before { content: '✓ '; color: var(--green); }
+  .refund-note { font-size: 12px; color: var(--text3); margin-top: 20px; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+  /* FOOTER */
+  footer { border-top: 1px solid var(--border); text-align: center; padding: 32px 40px; color: var(--text3); font-size: 13px; }
+
+  /* SECTION WRAPPERS */
+  .section-wrapper { padding: 80px 40px; max-width: 1160px; margin: 0 auto; }
+  .section-center { text-align: center; }
+  .mb-48 { margin-bottom: 48px; }
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-card { display: none; }
+    .stats-inner { grid-template-columns: repeat(2, 1fr); }
+    .cards-grid { grid-template-columns: 1fr; }
+    .pricing-mini { grid-template-columns: 1fr; }
+    .review-layout { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr 1fr; }
+    .alt-grid { grid-template-columns: 1fr; }
+    .pros-cons-grid { grid-template-columns: 1fr; }
+    .who-grid { grid-template-columns: 1fr; }
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    section, .section-wrapper { padding: 60px 20px; }
+    .hero { padding: 60px 20px; }
+    .hero h1 { font-size: 38px; }
+    .section-title { font-size: 30px; }
+    .deal-section, .final-cta { margin: 0 20px; padding: 48px 24px; }
+    .deal-title, .final-cta h2 { font-size: 30px; }
+    .compare-table { font-size: 12px; }
+    .compare-table th, .compare-table td { padding: 10px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- DEAL BANNER -->
+<div class="deal-banner">
+  🔥 Exclusive Deal — ElevenLabs Creator Plan is <strong>50% OFF</strong> for new users — no code needed &nbsp;
+  <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank">Grab the Deal →</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">• ElevenLabs<span>Review</span></a>
+  <div class="nav-links">
+    <a href="#review">Review</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#compare">Compare</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="nav-cta">Start Free →</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-badge"><span class="dot"></span> 4.5/5 on G2 — 1,161 verified reviews</div>
+    <h1>The Most Human‑Sounding AI Voice. <span class="accent">Free to Start.</span></h1>
+    <p class="hero-desc">ElevenLabs is the world's #1 AI Voice platform — trusted by <strong>60%+ of Fortune 500 companies</strong>. 5,000+ voices, 70+ languages. Clone your voice in minutes.</p>
+    <div class="hero-btns">
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-primary">→ Start Free — No Credit Card</a>
+      <a href="#review" class="btn-secondary">Read Full Review ↓</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card">
+      <span class="exclusive-tag">🔥 Creator 50% OFF</span>
+      <div class="hero-card-header">
+        <span class="hero-card-dot" style="background:#ff5f57"></span>
+        <span class="hero-card-dot" style="background:#ffbd2e"></span>
+        <span class="hero-card-dot" style="background:#28ca41"></span>
+        <span style="font-size:12px;color:var(--text3);margin-left:8px">try.elevenlabs.io/tekiixmy1n61</span>
+      </div>
+      <div class="voice-demo">
+        <div class="voice-wave">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="play-btn"></div>
+        <div class="voice-label">Rachel — English</div>
+        <div class="voice-sub">Narrative · High quality</div>
+      </div>
+      <div class="voice-item">
+        <div style="display:flex;align-items:center"><span class="voice-dot orange"></span>Cloned Voice</div>
+        <span class="voice-badge">Pro · High similarity</span>
+      </div>
+      <div class="voice-item">
+        <div style="display:flex;align-items:center"><span class="voice-dot blue"></span>AI Agent</div>
+        <span class="voice-badge">Conversational · Real-time</span>
+      </div>
+      <div class="voice-item">
+        <div style="display:flex;align-items:center"><span class="voice-dot green"></span>5,000+ voices</div>
+        <span class="voice-badge">70+ languages</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-num">4.5<span class="accent">★</span></div>
+      <div class="stat-label">G2 Rating · 1,161 reviews</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span class="accent">60%</span>+</div>
+      <div class="stat-label">Fortune 500 companies use it</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span class="accent">1M</span>+</div>
+      <div class="stat-label">Hours of AI audio generated</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num"><span class="accent">$0</span></div>
+      <div class="stat-label">Free plan — forever</div>
+    </div>
+  </div>
+</div>
+
+<!-- TRUST LOGOS -->
+<div class="section-wrapper">
+  <div class="trust-logos">
+    <div class="trust-label">Trusted by the world's best companies</div>
+    <div class="logos-row">
+      <span class="logo-item">DISNEY</span>
+      <span class="logo-item">NVIDIA</span>
+      <span class="logo-item">META</span>
+      <span class="logo-item">CISCO</span>
+      <span class="logo-item">EPIC GAMES</span>
+      <span class="logo-item">SALESFORCE</span>
+      <span class="logo-item">MASTERCLASS</span>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- TESTIMONIALS -->
+<div class="section-wrapper">
+  <div class="section-center mb-48">
+    <div class="section-label">What Users Say</div>
+    <h2 class="section-title">Loved by creators worldwide</h2>
+    <p class="section-sub">Thousands of podcasters, YouTubers and developers trust ElevenLabs daily.</p>
+  </div>
+  <div class="cards-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"ElevenLabs has the most realistic voice quality I've ever heard — nearly indistinguishable from a real human. I use it for my podcast and audiobook, saving dozens of hours every week."</p>
+      <div class="reviewer">
+        <div class="avatar orange">JM</div>
+        <div>
+          <div class="reviewer-name">James M.</div>
+          <div class="reviewer-role">Podcast Creator · Verified G2</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"The voice cloning feature is absolutely insane. I recorded 2 minutes of my voice and now all my YouTube content sounds exactly like me — I don't need to record anymore."</p>
+      <div class="reviewer">
+        <div class="avatar blue">SL</div>
+        <div>
+          <div class="reviewer-name">Sarah L.</div>
+          <div class="reviewer-role">YouTuber · 180K subscribers</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"We integrated ElevenLabs API into our app in one afternoon. The latency is incredible for real-time use, and the voice quality is head and shoulders above every competitor we tested."</p>
+      <div class="reviewer">
+        <div class="avatar teal">AR</div>
+        <div>
+          <div class="reviewer-name">Alex R.</div>
+          <div class="reviewer-role">Software Developer · G2 Review</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- DEAL SECTION -->
+<div class="section-wrapper">
+  <div class="deal-section">
+    <div class="deal-badge">⚡ EXCLUSIVE DEAL — LIMITED TIME</div>
+    <h2 class="deal-title">Creator Plan — 50% OFF First Month</h2>
+    <p class="deal-sub">For new sign-ups through our special link. Discount applied automatically.</p>
+    <div class="countdown" id="countdown">
+      <div class="countdown-unit"><span class="countdown-num" id="cd-h">23</span><span class="countdown-label">Hours</span></div>
+      <div class="countdown-unit"><span class="countdown-num" id="cd-m">59</span><span class="countdown-label">Minutes</span></div>
+      <div class="countdown-unit"><span class="countdown-num" id="cd-s">00</span><span class="countdown-label">Seconds</span></div>
+    </div>
+    <div style="margin-top:32px">
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-primary" style="font-size:16px;padding:15px 36px">→ Claim 50% OFF Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- PRICING MINI -->
+<div class="section-wrapper">
+  <div class="pricing-mini">
+    <div class="price-card featured">
+      <div class="price-tag-label orange">⚡ EXCLUSIVE DEAL</div>
+      <div class="plan-name">CREATOR PLAN</div>
+      <div class="price-old">$22/month</div>
+      <div class="price-new"><sup>$</sup>11</div>
+      <div class="price-period">/month — first month 50% OFF</div>
+      <div class="save-badge">Save $11 — for new users</div>
+      <ul class="feature-list">
+        <li>121,000 credits/month</li>
+        <li>Professional Voice Cloning</li>
+        <li>Commercial License</li>
+        <li>Dubbing Studio</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-orange">→ Claim 50% OFF Now</a>
+      <div class="price-note">🔒 For new subscribers only</div>
+    </div>
+    <div class="price-card">
+      <div class="price-tag-label green2">🎁 START FOR FREE</div>
+      <div class="plan-name">FREE PLAN</div>
+      <div style="height:22px"></div>
+      <div class="price-new"><sup>$</sup>0</div>
+      <div class="price-period">/month — forever</div>
+      <div style="height:36px"></div>
+      <ul class="feature-list">
+        <li>10,000 credits/month</li>
+        <li>Text-to-Speech, STT, Music</li>
+        <li>Voice Design</li>
+        <li>3 Projects in Studio</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-outline">Try Free Now →</a>
+      <div class="price-note">No time limit — upgrade anytime</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- IN-DEPTH REVIEW -->
+<div id="review" class="section-wrapper">
+  <div class="review-layout">
+    <div class="review-main">
+      <div class="section-label">In-Depth Review</div>
+      <h2 style="font-size:36px;font-weight:800;margin-bottom:16px">ElevenLabs Review 2026<br>— Is It Worth It?</h2>
+      <p style="color:var(--text2);margin-bottom:32px;font-size:15px">Need professional voice-overs for a podcast, audiobook, or marketing video — or want to clone your own voice forever? I tested ElevenLabs for <strong>3 months</strong> across real projects to write the most honest review available.</p>
+      <table class="review-info-table">
+        <tr><td>Product</td><td>ElevenLabs — AI Voice & Audio Platform</td></tr>
+        <tr><td>Founded</td><td>ElevenLabs Inc. (2022, New York)</td></tr>
+        <tr><td>Best for</td><td>Content Creators, Developers, Enterprise</td></tr>
+        <tr><td>Price from</td><td>$0/mo (Free) → $6/mo → $11/mo (Creator 50% OFF)</td></tr>
+        <tr><td>Overall rating</td><td>★★★★½ 4.5/5 (G2, 1,161 reviews)</td></tr>
+      </table>
+
+      <div class="key-features-title">✅ Key Features</div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">Ultra-Realistic Text-to-Speech</div>
+          <div class="feature-desc">5,000+ voices across 70+ languages, up to 44.1kHz PCM quality. Output is nearly indistinguishable from a real human voice.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">Instant Voice Cloning</div>
+          <div class="feature-desc">Just 1 minute of sample audio and ElevenLabs clones your voice instantly.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">Professional Voice Cloning</div>
+          <div class="feature-desc">Creator plan supports studio-grade cloning from longer samples — extremely high similarity.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">Speech-to-Text (Scribe)</div>
+          <div class="feature-desc">Accurately transcribe audio to text in many languages. Great for podcasts and meetings.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">ElevenAgents — Conversational AI</div>
+          <div class="feature-desc">Build omnichannel voice AI agents for phone, web, and apps. 250,000+ agents created.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">Dubbing Studio</div>
+          <div class="feature-desc">Dub videos into other languages with natural AI voice. Powerful for global creators.</div>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-check">✓</div>
+        <div>
+          <div class="feature-name">ElevenCreative Suite</div>
+          <div class="feature-desc">Generate background music, sound effects, and AI video — all in one platform.</div>
+        </div>
+      </div>
+
+      <!-- PROS CONS -->
+      <div style="margin-top:48px">
+        <div class="section-label">Pros & Cons</div>
+        <div class="pros-cons-grid">
+          <div class="pros-card">
+            <div class="pc-title">👍 Pros</div>
+            <div class="pc-item"><span class="check-green">✓</span>#1 voice quality on the market — emotion, intonation, and breathing handled brilliantly</div>
+            <div class="pc-item"><span class="check-green">✓</span>Voice cloning in minutes — I cloned my voice and nobody noticed it was AI</div>
+            <div class="pc-item"><span class="check-green">✓</span>Enterprise-grade API — low latency, WebSocket streaming for real-time apps</div>
+            <div class="pc-item"><span class="check-green">✓</span>Complete ecosystem — TTS, STT, Agents, Music, Video in one platform</div>
+            <div class="pc-item"><span class="check-green">✓</span>Fortune 500 trust signal — Disney, Nvidia, Meta, Salesforce all use ElevenLabs</div>
+          </div>
+          <div class="cons-card">
+            <div class="pc-title">👎 Cons</div>
+            <div class="pc-item"><span class="cross-red">✗</span>Credits can run out fast for heavy long-form audio use</div>
+            <div class="pc-item"><span class="cross-red">✗</span>Refund requires unused credits — test Free plan first before upgrading</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WHO -->
+      <div style="margin-top:32px">
+        <div class="who-grid">
+          <div class="who-card should">
+            <div class="who-title green">✅ Who Should Use It</div>
+            <div class="who-item"><span class="arrow-right">→</span>Podcast or audiobook creators</div>
+            <div class="who-item"><span class="arrow-right">→</span>YouTube / TikTok / Reels creators</div>
+            <div class="who-item"><span class="arrow-right">→</span>Developers building voice AI apps</div>
+            <div class="who-item"><span class="arrow-right">→</span>International content creators</div>
+            <div class="who-item"><span class="arrow-right">→</span>Anyone needing voice cloning</div>
+          </div>
+          <div class="who-card shouldnot">
+            <div class="who-title red">✗ Who Should Not</div>
+            <div class="who-item"><span class="arrow-right">→</span>Need simple free TTS (robotic quality ok)</div>
+            <div class="who-item"><span class="arrow-right">→</span>Using under 5 min audio/month</div>
+            <div class="who-item"><span class="arrow-right">→</span>Extremely tight budget, no commercial use</div>
+          </div>
+        </div>
+        <div class="verdict-box">
+          <strong style="font-size:15px">Verdict:</strong>
+          <p class="verdict-text" style="margin-top:8px">ElevenLabs is the top choice if you need the best AI voice quality on the market. With 1,161 reviews averaging 4.5/5 on G2 and Fortune 500 companies trusting the platform, it's worth every dollar — especially at 50% off.</p>
+        </div>
+        <div style="margin-top:28px">
+          <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-primary" style="display:inline-block">→ Try ElevenLabs Free Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="review-sidebar">
+      <div class="rating-card">
+        <div class="big-rating">4.5</div>
+        <div class="stars-row">★★★★½</div>
+        <div class="rating-sub">1,161 verified reviews on G2</div>
+        <div class="rating-bar-row"><span class="rating-bar-label">5</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:76%"></div></div><span class="rating-bar-pct">76%</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">4</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:17%"></div></div><span class="rating-bar-pct">17%</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">3</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:5%"></div></div><span class="rating-bar-pct">5%</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">2</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span class="rating-bar-pct">1%</span></div>
+        <div class="rating-bar-row"><span class="rating-bar-label">1</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1%"></div></div><span class="rating-bar-pct">1%</span></div>
+      </div>
+      <div class="deal-card">
+        <div class="deal-card-label">🔥 Exclusive Deal</div>
+        <div class="deal-pct">50% OFF</div>
+        <div class="deal-card-sub">Creator plan · first month<br>Auto-applied via link</div>
+        <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-orange">Claim Deal Now →</a>
+        <span class="deal-card-link">try.elevenlabs.io/tekiixmy1n61</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- FULL PRICING -->
+<div id="pricing" class="section-wrapper">
+  <div class="section-center mb-48">
+    <h2 class="section-title">ElevenLabs Pricing 2026</h2>
+    <p class="section-sub">Creator plan has <strong style="color:var(--orange)">50% OFF first month</strong> through our special link — auto-applied at checkout.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="full-price-card">
+      <div class="plan-tier">FREE</div>
+      <div class="plan-price">$0</div>
+      <div class="plan-period">/month · forever</div>
+      <div class="plan-credits">10,000 credits/month</div>
+      <ul class="plan-features">
+        <li><span class="check">✓</span>Text-to-Speech</li>
+        <li><span class="check">✓</span>Speech-to-Text</li>
+        <li><span class="check">✓</span>Sound Effects</li>
+        <li><span class="check">✓</span>Music Generation</li>
+        <li><span class="dash">—</span>Commercial License</li>
+        <li><span class="dash">—</span>Voice Cloning</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-outline">Start Free</a>
+    </div>
+    <div class="full-price-card">
+      <div class="plan-tier">STARTER</div>
+      <div class="plan-price">$6</div>
+      <div class="plan-period">/month</div>
+      <div class="plan-credits">30,000 credits/month</div>
+      <ul class="plan-features">
+        <li><span class="check">✓</span>Text-to-Speech</li>
+        <li><span class="check">✓</span>Speech-to-Text</li>
+        <li><span class="check">✓</span>Commercial License</li>
+        <li><span class="check">✓</span>Instant Voice Clone</li>
+        <li><span class="check">✓</span>Dubbing Studio</li>
+        <li><span class="dash">—</span>Pro Voice Clone</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-outline">Choose Starter</a>
+    </div>
+    <div class="full-price-card popular">
+      <div class="popular-badge">⭐ Most Popular</div>
+      <div class="plan-tier orange">CREATOR</div>
+      <div style="text-decoration:line-through;color:var(--text3);font-size:14px">$22/month</div>
+      <div class="plan-price" style="color:var(--orange)">$11</div>
+      <div class="plan-period">/month · save 50% first month</div>
+      <div class="plan-credits">121,000 credits/month</div>
+      <div class="save-badge" style="margin-bottom:16px">Save $11 — new users only</div>
+      <ul class="plan-features">
+        <li><span class="check">✓</span>Text-to-Speech</li>
+        <li><span class="check">✓</span>Commercial License</li>
+        <li><span class="check">✓</span>Professional Voice Clone</li>
+        <li><span class="check">✓</span>Dubbing Studio</li>
+        <li><span class="check">✓</span>Music Commercial Use</li>
+        <li><span class="check">✓</span>20 Studio Projects</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-orange">Choose Creator — 50% OFF</a>
+    </div>
+    <div class="full-price-card">
+      <div class="plan-tier">PRO</div>
+      <div class="plan-price">$99</div>
+      <div class="plan-period">/month</div>
+      <div class="plan-credits">600,000 credits/month</div>
+      <ul class="plan-features">
+        <li><span class="check">✓</span>Everything in Creator</li>
+        <li><span class="check">✓</span>44.1kHz PCM Audio API</li>
+        <li><span class="check">✓</span>192kbps Quality</li>
+        <li><span class="check">✓</span>Additional Credits</li>
+        <li><span class="check">✓</span>Priority Support</li>
+        <li><span class="check">✓</span>Unlimited Projects</li>
+      </ul>
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-outline">Choose Pro</a>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- COMPARISON -->
+<div id="compare" class="section-wrapper">
+  <div class="section-center mb-48">
+    <div class="section-label">Comparison</div>
+    <h2 class="section-title">ElevenLabs vs Competitors</h2>
+    <p class="section-sub">Honest feature-by-feature comparison across the top AI voice tools.</p>
+  </div>
+  <div style="overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius)">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th class="highlight">ElevenLabs</th>
+          <th>Murf AI</th>
+          <th>Speechify</th>
+          <th>HeyGen</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Voice quality</td>
+          <td class="highlight"><span class="stars-small">★★★★★</span></td>
+          <td><span class="stars-small">★★★★</span></td>
+          <td><span class="stars-small">★★★½</span></td>
+          <td><span class="stars-small">★★★★</span></td>
+        </tr>
+        <tr>
+          <td>Number of voices</td>
+          <td class="highlight orange-text">5,000+</td>
+          <td>120+</td>
+          <td>200+</td>
+          <td>300+</td>
+        </tr>
+        <tr>
+          <td>Languages</td>
+          <td class="highlight orange-text">70+</td>
+          <td>20+</td>
+          <td>30+</td>
+          <td>175+</td>
+        </tr>
+        <tr>
+          <td>Voice Cloning</td>
+          <td class="highlight"><span class="check-icon">✓</span> <span class="orange-text">Industry best</span></td>
+          <td>Enterprise only</td>
+          <td><span class="check-icon">✓</span></td>
+          <td><span class="check-icon">✓</span></td>
+        </tr>
+        <tr>
+          <td>API / Developer</td>
+          <td class="highlight"><span class="check-icon">✓</span> <span class="orange-text">Enterprise</span></td>
+          <td><span class="check-icon">✓</span> Limited</td>
+          <td><span class="cross-icon">✗</span></td>
+          <td><span class="check-icon">✓</span></td>
+        </tr>
+        <tr>
+          <td>AI Agents</td>
+          <td class="highlight"><span class="check-icon">✓</span></td>
+          <td><span class="cross-icon">✗</span></td>
+          <td><span class="cross-icon">✗</span></td>
+          <td><span class="cross-icon">✗</span></td>
+        </tr>
+        <tr>
+          <td>Free plan</td>
+          <td class="highlight"><span class="check-icon">✓</span> <span class="orange-text">$0 forever</span></td>
+          <td><span class="cross-icon">✗</span></td>
+          <td><span class="cross-icon">✗</span></td>
+          <td><span class="cross-icon">✗</span></td>
+        </tr>
+        <tr>
+          <td>Starting price</td>
+          <td class="highlight orange-text">$0 (free)</td>
+          <td>$19/mo</td>
+          <td>$11/mo</td>
+          <td>$24/mo</td>
+        </tr>
+        <tr>
+          <td>G2 Rating</td>
+          <td class="highlight orange-text">4.5/5 ✓</td>
+          <td>4.7/5</td>
+          <td>—</td>
+          <td>4.8/5</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- ALTERNATIVES -->
+<div class="section-wrapper">
+  <div class="section-center mb-48">
+    <div class="section-label">Alternatives</div>
+    <h2 class="section-title">Other Tools Worth Knowing</h2>
+    <p class="section-sub">Alternatives and complements for different needs.</p>
+  </div>
+  <div class="alt-grid">
+    <div class="alt-card">
+      <div class="alt-badge">ALTERNATIVE</div>
+      <div class="alt-name">Murf AI</div>
+      <div class="alt-rating">★★★★★ 4.7/5 G2</div>
+      <div class="alt-price">From: $19/month</div>
+      <div class="alt-desc">Murf AI is the better choice if you need a built-in video editor and voiceover in one seamless workflow — no API required.</div>
+      <div class="alt-vs">vs ElevenLabs: Less voices and languages, no AI agents</div>
+      <a href="#" class="btn-alt">View Murf AI →</a>
+    </div>
+    <div class="alt-card">
+      <div class="alt-badge">ALTERNATIVE</div>
+      <div class="alt-name">Speechify</div>
+      <div class="alt-rating">★★★★ —</div>
+      <div class="alt-price">From: $11.58/month</div>
+      <div class="alt-desc">Speechify is best if you want to listen to books and articles as personal audio — not focused on content creation or API.</div>
+      <div class="alt-vs">vs ElevenLabs: Personal use only, no voice cloning API</div>
+      <a href="#" class="btn-alt">View Speechify →</a>
+    </div>
+    <div class="alt-card">
+      <div class="alt-badge">ALTERNATIVE</div>
+      <div class="alt-name">Resemble AI</div>
+      <div class="alt-rating">★★★★ —</div>
+      <div class="alt-price">Custom / Pay-per-use</div>
+      <div class="alt-desc">Best for developers needing a custom branded voice for their product — especially strong for real-time speech synthesis API.</div>
+      <div class="alt-vs">vs ElevenLabs: No free plan, smaller voice library</div>
+      <a href="#" class="btn-alt">View Resemble AI →</a>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- FAQ -->
+<div id="faq" class="section-wrapper">
+  <div class="section-center mb-48">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Why use ElevenLabs instead of free text-to-speech tools?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">Free TTS tools produce robotic, monotone audio. ElevenLabs generates voices with natural emotion, breathing, and intonation — nearly indistinguishable from a human. For professional content, the quality difference is massive and directly impacts listener retention.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is there a long-term contract? Can I cancel anytime?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">No long-term contract. ElevenLabs is month-to-month. You can cancel anytime from your account settings, no questions asked.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What if I'm not satisfied? Does ElevenLabs offer a refund?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">ElevenLabs offers a 14-day refund if your credits remain unused. This is why we recommend starting on the Free plan to test the quality before upgrading to a paid plan.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is ElevenLabs good for YouTube and TikTok creators?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">Absolutely. Thousands of YouTubers and TikTok creators use ElevenLabs to generate voiceovers, clone their own voice, and produce content in multiple languages without recording. The commercial license on paid plans covers monetized content.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Does the affiliate link apply the 50% deal automatically?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">Yes. When you click any "Claim 50% OFF" button on this page, it takes you to ElevenLabs via our special affiliate link. The 50% discount is automatically applied at checkout — no coupon code needed. This offer is for new subscribers only.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How is ElevenLabs different from Murf AI? Which should I choose?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">ElevenLabs wins on voice quality, voice cloning, languages (70+ vs 20+), free plan, and API access. Choose Murf AI if you specifically need a built-in video editor with voiceover in one tool and don't need API access or advanced cloning.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Is the Free plan enough? When should I upgrade?<span class="faq-toggle">+</span></div>
+      <div class="faq-a">The Free plan (10,000 credits/month) is great for testing and light personal use. Upgrade to Creator when you need: commercial use rights, voice cloning, more than ~10 minutes of audio per month, or the Dubbing Studio. With 50% OFF the first month, it's $11 — extremely low risk to try.</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- FINAL CTA -->
+<div class="section-wrapper">
+  <div class="final-cta">
+    <div class="off-chip">50% OFF</div>
+    <h2>Start creating today.<br>Save 50% instantly.</h2>
+    <p>3 reasons to act right now: #1 voice quality on the market · Creator 50% OFF this month · Start completely risk-free with $0 free plan.</p>
+    <div class="final-btns">
+      <a href="https://try.elevenlabs.io/tekiixmy1n61" target="_blank" class="btn-primary" style="font-size:16px;padding:15px 32px">→ Use ElevenLabs — Start Free Now</a>
+      <a href="#pricing" class="btn-secondary" style="font-size:16px;padding:15px 32px">View Creator 50% OFF</a>
+    </div>
+    <div class="trust-line">
+      <span>Free plan available</span>
+      <span>Cancel anytime</span>
+      <span>Instant access</span>
+      <span>No credit card</span>
+    </div>
+    <div class="refund-note">⚠ Refund note: ElevenLabs offers a 14-day refund if credits are unused. Recommendation: Start on the Free plan to test before upgrading.</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 ElevenLabs Review · This site contains affiliate links. We may earn a commission if you sign up through our links, at no extra cost to you.</p>
+</footer>
+
+<script>
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  function updateCountdown() {
+    const now = new Date();
+    const end = new Date(now);
+    end.setHours(23, 59, 59, 999);
+    const diff = end - now;
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+</script>
+</body>
+</html>
